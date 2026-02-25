@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barbearia Contorno - João</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #1a1a1a;
+            color: #fff;
+            line-height: 1.6;
+        }
+        
+        /* HEADER */
+        header {
+            background: linear-gradient(135deg, #2d5016 0%, #1a3009 100%);
+            padding: 15px 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 100;
+        }
+        
+        .logo {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #90EE90;
+        }
+        
+        .whatsapp-btn {
+            background-color: #25D366;
+            color: #fff;
+            padding: 10px 20px;
+            border-radius: 25px;
+            font-weight: bold;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.9rem;
+        }
+        
+        /* HERO */
+        .hero {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1503951914875-452162b0f3f1?w=1920');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+        
+        .hero h1 {
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            color: #90EE90;
+        }
+        
+        .hero h2 {
+            font-size: 1.5rem;
+            margin-bottom: 20px;
+            color: #fff;
+        }
+        
+        .hero p {
+            font-size: 1.1rem;
+            color: #ccc;
+            margin-bottom: 30px;
+        }
+        
+        .cta-btn {
+            background-color: #90EE90;
+            color: #1a1a1a;
+            padding: 15px 40px;
+            border-radius: 30px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            text-decoration: none;
+        }
+        
+        /* SERVIÇOS */
+        .section {
+            padding: 60px 20px;
+        }
+        
+        .section-title {
+            text-align: center;
+            font-size: 2rem;
+            margin-bottom: 40px;
+            color: #90EE90;
+        }
+        
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        
+        .service-card {
+            background: #2a2a2a;
+            padding: 30px;
+            border-radius: 15px;
+            text-align: center;
+            border: 2px solid #333;
+            transition: 0.3s;
+        }
+        
+        .service-card:hover {
+            border-color: #90EE90;
+            transform: translateY(-5px);
+        }
+        
+        .service-card i {
+            font-size: 2.5rem;
+            color: #90EE90;
+            margin-bottom: 15px;
+        }
+        
+        .service-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+        }
+        
+        .price {
+            font-size: 2rem;
+            color: #90EE90;
+            font-weight: bold;
+        }
+        
+        .price span {
+            font-size: 1rem;
+            color: #888;
+        }
+        
+        .obs {
+            font-size: 0.85rem;
+            color: #888;
+            margin-top: 10px;
+        }
+        
+        /* LOCALIZAÇÃO */
+        .location {
+            background: #2a2a2a;
+            text-align: center;
+            padding: 60px 20px;
+        }
+        
+        .location i {
+            font-size: 3rem;
+            color: #90EE90;
+            margin-bottom: 20px;
+        }
+        
+        .location h2 {
+            color: #90EE90;
+            margin-bottom: 20px;
+        }
+        
+        .location p {
+            font-size: 1.2rem;
+            color: #ccc;
+            margin-bottom: 10px;
+        }
+        
+        /* HORÁRIOS */
+        .horarios {
+            background: linear-gradient(135deg, #2d5016 0%, #1a3009 100%);
+            padding: 40px 20px;
+            text-align: center;
+        }
+        
+        .horarios h2 {
+            color: #90EE90;
+            margin-bottom: 20px;
+        }
+        
+        .horarios p {
+            margin: 10px 0;
+            font-size: 1.1rem;
+        }
+        
+        /* FOOTER */
+        footer {
+            background: #111;
+            text-align: center;
+            padding: 20px;
+            color: #666;
+        }
+        
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 2rem; }
+            .logo { font-size: 1rem; }
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="logo">✂️ Barbearia Contorno</div>
+        <a href="https://wa.me/5574988018791" class="whatsapp-btn">
+            <i class="fab fa-whatsapp"></i> Agendar
+        </a>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <h1>✂️ Barbearia Contorno</h1>
+        <h2>João, seu barbeiro</h2>
+        <p>Corte de qualidade pelo melhor preço da cidade!</p>
+        <a href="https://wa.me/5574988018791" class="cta-btn">Agendar Agora</a>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section class="section">
+        <h2 class="section-title">💈 Nossos Preços</h2>
+        <div class="services-grid">
+            <!-- Corte -->
+            <div class="service-card">
+                <i class="fas fa-cut"></i>
+                <h3>Corte de Cabelo</h3>
+                <p class="price">R$ 25</p>
+            </div>
+            
+            <!-- Completo -->
+            <div class="service-card">
+                <i class="fas fa-star"></i>
+                <h3>Corte Completo</h3>
+                <p>Corte + Barba + Sobrancelha</p>
+                <p class="price">R$ 30</p>
+            </div>
+            
+            <!-- Barba -->
+            <div class="service-card">
+                <i class="fas fa-user"></i>
+                <h3>Barba</h3>
+                <p class="price">GRÁTIS</p>
+                <p class="obs">Incluso no completo</p>
+            </div>
+            
+            <!-- Sobrancelha -->
+            <div class="service-card">
+                <i class="fas fa-eye"></i>
+                <h3>Sobrancelha</h3>
+                <p class="price">GRÁTIS</p>
+                <p class="obs">Incluso no completo</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- HORÁRIOS -->
+    <section class="horarios">
+        <h2>🕐 Horário de Funcionamento</h2>
+        <p>Segunda a Sexta: 9h às 20h</p>
+        <p>Sábado: 9h às 18h</p>
+        <p>Domingo: Fechado</p>
+    </section>
+
+    <!-- LOCALIZAÇÃO -->
+    <section class="location">
+        <i class="fas fa-map-marker-alt"></i>
+        <h2>📍 Onde Estamos</h2>
+        <p>Barbearia Contorno</p>
+        <p>Venha nos fazer uma visita!</p>
+        <br>
+        <a href="https://wa.me/5574988018791" class="cta-btn">Falar com João</a>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2024 Barbearia Contorno - Todos os direitos reservados</p>
+    </footer>
+</body>
+</html>
